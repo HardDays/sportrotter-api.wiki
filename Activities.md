@@ -1,0 +1,268 @@
+# Get all: 
+
+**Route:** /activities/get_all
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Params:** ?limit=1&offset=10
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+   [
+
+      {
+
+        "id": 8,
+
+        "image_id": 33,
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "created_at": "2017-08-11T15:19:33.747Z",
+
+        "updated_at": "2017-08-11T15:19:33.747Z",
+
+        "user_id": 22,
+
+        "calendar": []
+    },
+    {
+
+        "id": 10,
+
+        "image_id": null,
+
+        "title": null,
+
+        "price": null,
+
+        "num_of_bookings": null,
+
+        "address": null,
+
+        "description": null,
+
+        "created_at": "2017-08-12T12:34:15.921Z",
+
+        "updated_at": "2017-08-12T12:34:15.921Z",
+
+        "user_id": 21,
+
+        "calendar": [
+
+            {
+
+                "id": 23,
+
+                "date": "0022-01-01T00:00:00.000Z",
+
+                "activity_id": 10,
+
+                "created_at": "2017-08-12T12:34:15.935Z",
+
+                "updated_at": "2017-08-12T12:34:15.935Z"
+
+            },
+
+            {
+
+                "id": 24,
+
+                "date": "0222-01-01T00:00:00.000Z",
+
+                "activity_id": 10,
+
+                "created_at": "2017-08-12T12:34:15.941Z",
+
+                "updated_at": "2017-08-12T12:34:15.941Z"
+
+            }
+
+        ]
+
+    }
+
+  ]
+
+}
+
+* 403 - Unauthorized
+
+
+# Search for professionals
+
+**Route:** /activities/get/<id>
+
+**Params:** ?user_id=1&title=fff&description=123&address=aaaa
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+ {
+
+        "id": 8,
+
+        "image_id": 33,
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "created_at": "2017-08-11T15:19:33.747Z",
+
+        "updated_at": "2017-08-11T15:19:33.747Z",
+
+        "user_id": 22,
+
+        "calendar": []
+}
+
+* 403 - Unauthorized
+
+# Create:
+ 
+**Route:** /activities/create
+
+**Request:** POST
+
+**Body:**
+
+{
+
+        "image": "base64 of image",
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "calendar": [2132321, 13312321]
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+         "id": 8,
+
+        "image_id": 33,
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "created_at": "2017-08-11T15:19:33.747Z",
+
+        "updated_at": "2017-08-11T15:19:33.747Z",
+
+        "user_id": 22,
+
+        "calendar": []
+
+}
+
+
+# Update:
+ 
+**Route:** /activities/update/<id>
+
+**Request:** PUT
+
+**Body:**
+
+{
+
+        "image": "base64 of image",
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "calendar": [2132321, 13312321]
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+         "id": 8,
+
+        "image_id": 33,
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "created_at": "2017-08-11T15:19:33.747Z",
+
+        "updated_at": "2017-08-11T15:19:33.747Z",
+
+        "user_id": 22,
+
+        "calendar": []
+
+}
+
+* 403 - unauthorized
+
+# Delete:
+ 
+**Route:** /activities/delete/<id>
+
+**Request:** DELETE
+
+**Results**
+
+* 204 - OK
+* 403 - Unauthorized
+* 404 - Not found
