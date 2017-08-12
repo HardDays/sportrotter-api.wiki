@@ -11,7 +11,7 @@
 **Results:**
 
 * 200 - Ok:
-`
+
 {   
 
    [
@@ -73,7 +73,7 @@
   ]
 
 }
-`
+
 
 #Create:
  
@@ -84,7 +84,7 @@
 **Body:**
 
 For client users:
-`
+
 {   
 
    "email": "kek",
@@ -102,10 +102,10 @@ For client users:
    "user_type": "client"
    
 }
-`
+
 
 For professional users:
-`
+
 {   
 
    "email": "kek",
@@ -133,12 +133,12 @@ For professional users:
    "background": "base64  of background"
 
 }
-`
+
 
 **Results:**
 
 * 200 - Ok:
-`
+
 {   
         "id": 1,
 
@@ -159,4 +159,3 @@ For professional users:
         "gender": "female"
 
 }
-`
