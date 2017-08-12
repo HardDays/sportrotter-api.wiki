@@ -73,3 +73,85 @@
 
 }
 `
+
+ Get all: 
+**Route:** /users/create
+
+**Request:** POST
+
+**Body:**
+
+For client users:
+`
+{   
+   "email": "kek",
+
+   "password": "pass",
+    
+   "name": "fullname",
+
+   "image": "base64 string of image",
+
+   "date_of_birth" : "2017-08-10",
+  
+   "gender": "male" or "female" or null,
+
+   "user_type": "client"
+   
+}
+`
+
+For professional users:
+`
+{   
+   "email": "kek",
+
+   "password": "pass",
+    
+   "name": "fullname",
+
+   "image": "base64 string of image",
+
+   "date_of_birth" : "2017-08-10",
+  
+   "gender": "male" or "female" or null,
+
+   "user_type": "professional",
+
+   "address": "addr",
+   
+   "phone": "12228",
+
+   "description": descr",
+
+   "diploma": "base64  of diploma scan",
+
+   "background": "base64  of background"
+}
+`
+
+**Results:**
+
+* 200 - Ok:
+`
+{   
+        "id": 1,
+
+        "email": "kek",
+
+        "created_at": "2017-08-10T11:00:30.255Z",
+
+        "updated_at": "2017-08-10T11:00:30.255Z",
+
+        "name": "aaa",
+ 
+        "date_of_birth": "2017-08-10T15:44:12.260Z",
+
+        "image_id": 5,
+
+        "user_type": "client",
+
+        "gender": "female"
+
+}
+`
