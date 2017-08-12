@@ -220,7 +220,7 @@ For professional users:
 
    "image": "base64 string of image",
 
-   "date_of_birth" : "2017-08-10",
+   "date_of_birth" : 2131321,
   
    "gender": "male" or "female" or null,
 
