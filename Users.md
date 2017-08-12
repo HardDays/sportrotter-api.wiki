@@ -77,7 +77,7 @@
 * 403 - Unauthorized
 
 
-#Search for professionals
+# Search for professionals
 
 **Route:** /users/get_professionals
 
@@ -133,7 +133,7 @@
 
 * 403 - Unauthorized
 
-#Get me
+# Get me
 
 **Route:** /users/get_me
 
@@ -179,7 +179,7 @@
 
 * 403 - Unauthorized
 
-#Create:
+# Create:
  
 **Route:** /users/create
 
@@ -265,7 +265,7 @@ For professional users:
 }
 
 
-#Update:
+# Update:
  
 **Route:** /users/update/<id>
 
