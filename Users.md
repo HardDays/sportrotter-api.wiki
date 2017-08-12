@@ -1,4 +1,5 @@
 # Get all: 
+
 **Route:** /users/get_all
 
 **Request:** GET
@@ -74,7 +75,8 @@
 }
 `
 
- Get all: 
+#Create:
+ 
 **Route:** /users/create
 
 **Request:** POST
@@ -84,6 +86,7 @@
 For client users:
 `
 {   
+
    "email": "kek",
 
    "password": "pass",
@@ -104,6 +107,7 @@ For client users:
 For professional users:
 `
 {   
+
    "email": "kek",
 
    "password": "pass",
@@ -127,6 +131,7 @@ For professional users:
    "diploma": "base64  of diploma scan",
 
    "background": "base64  of background"
+
 }
 `
 
