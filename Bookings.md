@@ -98,7 +98,7 @@
 
         "num_of_participants" : 2,
 
-        "date" : 12122
+        "date" : "year-MM-ddThh:mm:ss"
 }
 
 **Results:**
