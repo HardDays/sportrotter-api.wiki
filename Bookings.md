@@ -175,7 +175,7 @@
 
 # Update:
  
-**Route:** /bookings/update/<id>
+**Route:** /bookings/update/<booking_id>
 
 **Request:** PUT
 
@@ -222,7 +222,7 @@
 
 # Delete:
  
-**Route:** /bookings/delete/<id>
+**Route:** /bookings/delete/<booking_id>
 
 **Request:** DELETE
 
