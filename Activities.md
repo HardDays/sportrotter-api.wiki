@@ -166,7 +166,7 @@ calendar - array of raw timestamps (can change, if needed)
 
         "description": "dsds",
 
-        "calendar": [2132321, 13312321]
+        "calendar": ["year-MM-ddThh:mm:ss", ...]
 }
 
 **Results:**
@@ -221,7 +221,7 @@ calendar - array of raw timestamps (can change, if needed)
 
         "description": "dsds",
 
-        "calendar": [2132321, 13312321]
+        "calendar": ["year-MM-ddThh:mm:ss", ...]
 }
 
 **Results:**
