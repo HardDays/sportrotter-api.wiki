@@ -1,5 +1,5 @@
 # Get by id:
-**Route:** /images/get/:id
+**Route:** /images/get/<image_id>
 
 **Request:** GET
 
