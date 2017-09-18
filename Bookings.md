@@ -38,7 +38,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 
 # Get activity bookings: 
@@ -125,7 +125,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 * 422 - error in fields, or max number of bookings per day reached
 
@@ -167,11 +167,9 @@
 
 }
 
-* 403 - unauthorized
+* 403 - Forbidden
 
 * 404 - not found
-
-
 
 # Update:
  
@@ -213,7 +211,7 @@
 
 }
 
-* 403 - unauthorized
+* 403 - Forbidden
 
 * 404 - not found
 
@@ -229,5 +227,5 @@
 **Results**
 
 * 204 - OK
-* 403 - Unauthorized
+* 403 - Forbidden
 * 404 - Not found
