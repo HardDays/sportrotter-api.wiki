@@ -66,7 +66,7 @@
 
 **Request:** POST
 
-**Headers:** [Content-Type: application/json]
+Headers: [Authorization: token]
 
 **Body:**
 
@@ -110,7 +110,7 @@
 
 **Request:** DELETE
 
-**Headers:** [Content-Type: application/json]
+Headers: [Authorization: token]
 
 **Body:**
 
