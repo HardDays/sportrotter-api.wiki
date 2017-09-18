@@ -2,7 +2,7 @@
  
 **Route:** /auth/login
 
-**Request:** PUT
+**Request:** POST
 
 **Body:**
 
@@ -31,7 +31,7 @@
  
 **Route:** /auth/logout
 
-**Request:** PUT
+**Request:** POST
 
 **Headers:** [Authorization: token]
 
