@@ -150,6 +150,8 @@
 
 **Body:**
 
+calendar - array of raw timestamps (can change, if needed)
+
 {
 
         "image": "base64 of image",
