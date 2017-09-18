@@ -30,7 +30,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 * 404 - Not found
 
@@ -74,7 +74,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 # Get Received
 
@@ -116,7 +116,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 # Mark message as read
 
@@ -175,4 +175,4 @@
         "is_read": "true"
 }
 
-* 403 - unauthorized
+* 403 - Forbidden
