@@ -6,7 +6,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?limit=1&offset=10&title=title&description=descr&address=adddr&user_id=1
+**Params:** ?limit=1&offset=10&title=title&description=descr&address=adddr&user_id=1&dates[]=2015-10-03T00:32&dates[]=2015-10-03
 
 **Results:**
 
