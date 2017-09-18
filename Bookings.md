@@ -2,6 +2,8 @@
 
 **Route:** /bookings/get_my_bookings
 
+**Params:** ?limit=1&offset=10
+
 **Request:** GET
 
 **Headers:** [Authorization: token]
@@ -44,6 +46,8 @@
 # Get activity bookings: 
 
 **Route:** /bookings/get_activity_bookings/<activity_id>
+
+**Params:** ?limit=1&offset=10
 
 **Request:** GET
 
