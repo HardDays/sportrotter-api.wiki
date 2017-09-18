@@ -105,7 +105,7 @@
 
 # GET
 
-**Route:** /activities/get/<id>
+**Route:** /activities/get/<activity_id>
 
 **Request:** GET
 
@@ -201,7 +201,7 @@ calendar - array of raw timestamps (can change, if needed)
 
 # Update:
  
-**Route:** /activities/update/<id>
+**Route:** /activities/update/<activity_id>
 
 **Request:** PUT
 
@@ -257,7 +257,7 @@ calendar - array of raw timestamps (can change, if needed)
 
 # Delete:
  
-**Route:** /activities/delete/<id>
+**Route:** /activities/delete/<activity_id>
 
 **Request:** DELETE
 
