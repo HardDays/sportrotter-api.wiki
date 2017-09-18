@@ -94,6 +94,8 @@
 
 **Request:** POST
 
+**Headers:** [Authorization: token]
+
 **Body:**
 
 {
@@ -139,6 +141,8 @@
 
 **Request:** POST
 
+**Headers:** [Authorization: token]
+
 **Body:**
 
 {
@@ -178,6 +182,8 @@
 # Update:
  
 **Route:** /bookings/update/<booking_id>
+
+**Headers:** [Authorization: token]
 
 **Request:** PUT
 
@@ -227,6 +233,8 @@
 **Route:** /bookings/delete/<booking_id>
 
 **Request:** DELETE
+
+**Headers:** [Authorization: token]
 
 **Results**
 
