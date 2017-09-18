@@ -4,8 +4,6 @@
 
 **Request:** GET
 
-**Headers:** [Authorization: token]
-
 **Params:** ?limit=1&offset=10
 
 **Results:**
@@ -74,16 +72,54 @@
 
 }
 
-* 403 - Unauthorized
+# Change password: 
 
+**Route:** /users/change_password
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+  "old_password" : "ssddsds",  
+  "new_password" : "dsdssdds"
+
+}
+
+**Results:**
+
+* 200 - Ok:
+
+{
+        "id": 1,
+
+        "email": "kek",
+
+        "created_at": "2017-08-10T11:00:30.255Z",
+
+        "updated_at": "2017-08-10T11:00:30.255Z",
+
+        "name": "aaa",
+ 
+        "date_of_birth": "2017-08-10T15:44:12.260Z",
+
+        "image_id": 5,
+
+        "user_type": "client",
+
+        "gender": "female"
+}
+
+* 403 -Forbidden
 
 # Search for professionals
 
 **Route:** /users/get_professionals
 
 **Request:** GET
-
-**Headers:** [Authorization: token]
 
 **Params:** ?limit=1&offset=10&description=kek&address=addr
 
@@ -177,7 +213,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 # Create:
  
@@ -346,4 +382,4 @@ For professional users:
 
 }
 
-* 403 - unauthorized
+* 403 - Forbidden
