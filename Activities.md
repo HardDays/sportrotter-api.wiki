@@ -100,7 +100,7 @@
 
 }
 
-* 403 - Unauthorized
+* 403 - Forbidden
 
 
 # GET
@@ -253,7 +253,7 @@ calendar - array of raw timestamps (can change, if needed)
 
 }
 
-* 403 - unauthorized
+* 403 - Forbidden
 
 # Delete:
  
@@ -264,5 +264,53 @@ calendar - array of raw timestamps (can change, if needed)
 **Results**
 
 * 204 - OK
-* 403 - Unauthorized
+* 403 - Forbidden
 * 404 - Not found
+
+# Rate:
+**Route:** /activities/rate
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+rate - from 1 to 5
+
+{
+
+"activity_id" : 1
+
+"rate" : 3
+
+}
+
+**Results:**
+
+* 200 - Ok
+
+* 403 - Forbidden
+
+* 422 - Wrong parameters or already voted, see error
+
+# Unrate:
+**Route:** /activities/unrate
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+"activity_id" : 1
+
+}
+
+**Results:**
+
+* 204 - Ok
+* 403 - Forbidden
+* 422 - Wrong parameters
