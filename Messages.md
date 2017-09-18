@@ -1,6 +1,6 @@
 # Get: 
 
-**Route:** /messages/get/<id>
+**Route:** /messages/get/<message_id>
 
 **Request:** GET
 
@@ -120,7 +120,7 @@
 
 # Mark message as read
 
-**Route:** /messages/mark_read/<id>
+**Route:** /messages/mark_read/<message_id>
 
 **Request:** POST
 
