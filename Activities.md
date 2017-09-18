@@ -103,11 +103,9 @@
 * 403 - Unauthorized
 
 
-# Search for professionals
+# GET
 
 **Route:** /activities/get/<id>
-
-**Params:** ?user_id=1&title=fff&description=123&address=aaaa
 
 **Request:** GET
 
