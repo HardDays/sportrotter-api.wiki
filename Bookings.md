@@ -42,6 +42,93 @@
 
 * 403 - Forbidden
 
+# Get my past bookings: 
+
+**Route:** /bookings/get_past_bookings
+
+**Params:** ?limit=1&offset=10
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+   [
+
+      {
+
+        "id": 5,
+
+        "activity_id": 12,
+
+        "date": "0022-01-01T00:00:00.000Z",
+
+        "num_of_participants": 2,
+
+        "is_validated": false,
+
+        "created_at": "2017-08-16T16:48:56.921Z",
+
+        "updated_at": "2017-08-16T16:48:56.921Z",
+
+        "user_id": 29
+
+       },
+
+  ]
+
+}
+
+* 403 - Forbidden
+
+# Get my future bookings: 
+
+**Route:** /bookings/get_future_bookings
+
+**Params:** ?limit=1&offset=10
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+{   
+
+   [
+
+      {
+
+        "id": 5,
+
+        "activity_id": 12,
+
+        "date": "0022-01-01T00:00:00.000Z",
+
+        "num_of_participants": 2,
+
+        "is_validated": false,
+
+        "created_at": "2017-08-16T16:48:56.921Z",
+
+        "updated_at": "2017-08-16T16:48:56.921Z",
+
+        "user_id": 29
+
+       },
+
+  ]
+
+}
+
+* 403 - Forbidden
 
 # Get activity bookings: 
 
