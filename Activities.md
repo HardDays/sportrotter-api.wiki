@@ -40,7 +40,9 @@ detailed_address showed only for users who booked in
 
         "user_id": 22,
 
-        "calendar": []
+        "calendar": [],
+
+        "rate": 4.8
     },
     {
 
@@ -94,7 +96,9 @@ detailed_address showed only for users who booked in
 
             }
 
-        ]
+        ],
+
+        "rate": 4.8
 
     }
 
@@ -141,7 +145,9 @@ detailed_address only for booked users
 
         "user_id": 22,
 
-        "calendar": []
+        "calendar": [],
+
+        "rate": 4.8
 }
 
 * 403 - Unauthorized
@@ -172,7 +178,9 @@ calendar - array of raw timestamps (can change, if needed)
 
         "description": "dsds",
 
-        "calendar": ["year-MM-ddThh:mm:ss", ...]
+        "calendar": ["year-MM-ddThh:mm:ss", ...],
+
+        "rate": 4.8
 }
 
 **Results:**
@@ -202,7 +210,9 @@ calendar - array of raw timestamps (can change, if needed)
 
         "user_id": 22,
 
-        "calendar": []
+        "calendar": [],
+
+        "rate": 4.8
 
 }
 
@@ -233,7 +243,9 @@ calendar - array of raw timestamps (can change, if needed)
 
         "description": "dsds",
 
-        "calendar": ["year-MM-ddThh:mm:ss", ...]
+        "calendar": ["year-MM-ddThh:mm:ss", ...],
+
+        "rate": 4.8
 }
 
 **Results:**
@@ -263,7 +275,9 @@ calendar - array of raw timestamps (can change, if needed)
 
         "user_id": 22,
 
-        "calendar": []
+        "calendar": [],
+
+        "rate": 4.8
 
 }
 
