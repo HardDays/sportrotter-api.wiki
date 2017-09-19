@@ -8,6 +8,8 @@
 
 **Results:**
 
+detailed_address showed only for users who booked in
+
 * 200 - Ok:
 
 {   
@@ -27,6 +29,8 @@
         "num_of_bookings": 22,
 
         "address": "sd",
+
+        "detailed_address": "donetsk",
 
         "description": "dsds",
 
@@ -111,6 +115,8 @@
 
 * 200 - Ok:
 
+detailed_address only for booked users
+
  {
 
         "id": 8,
@@ -124,6 +130,8 @@
         "num_of_bookings": 22,
 
         "address": "sd",
+
+        "detailed_address": "detailed_address",
 
         "description": "dsds",
 
@@ -160,6 +168,8 @@ calendar - array of raw timestamps (can change, if needed)
 
         "address": "sd",
 
+        "detailed_address": "detailed_address",
+
         "description": "dsds",
 
         "calendar": ["year-MM-ddThh:mm:ss", ...]
@@ -181,6 +191,8 @@ calendar - array of raw timestamps (can change, if needed)
         "num_of_bookings": 22,
 
         "address": "sd",
+ 
+        "detailed_address": "detailed_address",
 
         "description": "dsds",
 
@@ -217,6 +229,8 @@ calendar - array of raw timestamps (can change, if needed)
 
         "address": "sd",
 
+        "detailed_address": "detailed_address",
+
         "description": "dsds",
 
         "calendar": ["year-MM-ddThh:mm:ss", ...]
@@ -238,6 +252,8 @@ calendar - array of raw timestamps (can change, if needed)
         "num_of_bookings": 22,
 
         "address": "sd",
+
+        "detailed_address": "detailed_address",
 
         "description": "dsds",
 
