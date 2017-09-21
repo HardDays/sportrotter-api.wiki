@@ -27,7 +27,17 @@
 
         "user_type": "client",
 
-        "gender": "female"
+        "gender": "female",
+   
+        "address": "Donetsk,
+ 
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 12.1357838875515,
+
+        "bearing": "262.072144537292"
 
 }
 
@@ -67,7 +77,17 @@
 
         "user_type": "client",
 
-        "gender": "female"
+        "gender": "female",
+
+        "address": "Donetsk,
+ 
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 12.1357838875515,
+
+        "bearing": "262.072144537292"
 
       },
 
@@ -99,7 +119,17 @@
 
         "phone": "121212",
 
-        "description": "sdsdd"
+        "description": "sdsdd",
+
+        "address": "Donetsk,
+ 
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 12.1357838875515,
+
+        "bearing": "262.072144537292"
 
     }
 
@@ -240,11 +270,19 @@
 
         "diploma_id": 1,
 
-        "address": "sdsd",
-
         "phone": "121212",
 
-        "description": "sdsdd"
+        "description": "sdsdd",
+
+        "address": "Donetsk,
+ 
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 12.1357838875515,
+
+        "bearing": "262.072144537292"
 
 }
 
@@ -274,7 +312,9 @@ For client users:
   
    "gender": "male" or "female" or null,
 
-   "user_type": "client"
+   "user_type": "client",
+
+   "address" : "addr"
    
 }
 
@@ -331,7 +371,17 @@ For professional users:
 
         "user_type": "client",
 
-        "gender": "female"
+        "gender": "female",
+
+        "address": "Donetsk,
+ 
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 12.1357838875515,
+
+        "bearing": "262.072144537292"
 
 }
 
@@ -359,6 +409,8 @@ For client users:
    "date_of_birth" : "2017-08-10",
   
    "gender": "male" or "female" or null,
+
+   "address": "addr"
   
 }
 
@@ -413,7 +465,17 @@ For professional users:
 
         "user_type": "client",
 
-        "gender": "female"
+        "gender": "female",
+
+        "address": "Donetsk,
+ 
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 12.1357838875515,
+
+        "bearing": "262.072144537292"
 
 }
 
