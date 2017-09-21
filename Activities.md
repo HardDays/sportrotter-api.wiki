@@ -8,7 +8,7 @@
 
 **Results:**
 
-detailed_address showed only for users who booked in
+detailed_address, lat, lng, distance, bearing showed only for users who booked in
 
 * 200 - Ok:
 
@@ -42,7 +42,15 @@ detailed_address showed only for users who booked in
 
         "calendar": [],
 
-        "rate": 4.8
+        "rate": 4.8,
+
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 7.54082650006228,
+
+        "bearing": "262.072144537292"
     },
     {
 
@@ -119,7 +127,7 @@ detailed_address showed only for users who booked in
 
 * 200 - Ok:
 
-detailed_address only for booked users
+detailed_address, lat, lng, distance, bearing showed only for users who booked in
 
  {
 
@@ -135,8 +143,6 @@ detailed_address only for booked users
 
         "address": "sd",
 
-        "detailed_address": "detailed_address",
-
         "description": "dsds",
 
         "created_at": "2017-08-11T15:19:33.747Z",
@@ -147,7 +153,17 @@ detailed_address only for booked users
 
         "calendar": [],
 
-        "rate": 4.8
+        "rate": 4.8,
+
+        "detailed_address": "detailed_address",
+
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 7.54082650006228,
+
+        "bearing": "262.072144537292"
 }
 
 * 403 - Unauthorized
