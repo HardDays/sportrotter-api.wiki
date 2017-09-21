@@ -1,3 +1,38 @@
+# Get: 
+
+**Route:** /users/get/<user_id>
+
+**Request:** GET
+
+**Results:**
+
+* 200 - Ok:
+
+
+{
+
+        "id": 1,
+
+        "email": "kek",
+
+        "created_at": "2017-08-10T11:00:30.255Z",
+
+        "updated_at": "2017-08-10T11:00:30.255Z",
+
+        "name": "aaa",
+ 
+        "date_of_birth": "2017-08-10T15:44:12.260Z",
+
+        "image_id": 5,
+
+        "user_type": "client",
+
+        "gender": "female"
+
+}
+
+404 - Not found
+
 # Get all: 
 
 **Route:** /users/get_all
