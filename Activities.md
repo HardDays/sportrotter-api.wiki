@@ -117,6 +117,125 @@ detailed_address, lat, lng, distance, bearing showed only for users who booked i
 * 403 - Forbidden
 
 
+# Discover: 
+
+**Route:** /activities/discover
+
+**Request:** GET
+
+**Params:** ?limit=1&offset=10&title=title&description=descr&address=adddr&user_id=1&dates[]=2015-10-03T00:32&dates[]=2015-10-03&radius=15
+
+**Results:**
+
+detailed_address, lat, lng, distance, bearing showed only for users who booked in
+
+* 200 - Ok:
+
+{   
+
+   [
+
+      {
+
+        "id": 8,
+
+        "image_id": 33,
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "detailed_address": "donetsk",
+
+        "description": "dsds",
+
+        "created_at": "2017-08-11T15:19:33.747Z",
+
+        "updated_at": "2017-08-11T15:19:33.747Z",
+
+        "user_id": 22,
+
+        "calendar": [],
+
+        "rate": 4.8,
+
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 7.54082650006228,
+
+        "bearing": "262.072144537292"
+    },
+    {
+
+        "id": 10,
+
+        "image_id": null,
+
+        "title": null,
+
+        "price": null,
+
+        "num_of_bookings": null,
+
+        "address": null,
+
+        "description": null,
+
+        "created_at": "2017-08-12T12:34:15.921Z",
+
+        "updated_at": "2017-08-12T12:34:15.921Z",
+
+        "user_id": 21,
+
+        "calendar": [
+
+            {
+
+                "id": 23,
+
+                "date": "0022-01-01T00:00:00.000Z",
+
+                "activity_id": 10,
+
+                "created_at": "2017-08-12T12:34:15.935Z",
+
+                "updated_at": "2017-08-12T12:34:15.935Z"
+
+            },
+
+            {
+
+                "id": 24,
+
+                "date": "0222-01-01T00:00:00.000Z",
+
+                "activity_id": 10,
+
+                "created_at": "2017-08-12T12:34:15.941Z",
+
+                "updated_at": "2017-08-12T12:34:15.941Z"
+
+            }
+
+        ],
+
+        "rate": 4.8
+
+    }
+
+  ]
+
+}
+
+* 403 - Forbidden
+
+
 # GET
 
 **Route:** /activities/get/<activity_id>
