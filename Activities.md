@@ -8,7 +8,7 @@
 
 **Results:**
 
-detailed_address, lat, lng, distance, bearing showed only for users who booked in
+detailed_address, lat, lng showed only for users who booked in
 
 * 200 - Ok:
 
@@ -129,7 +129,7 @@ radius in kilometers
 
 **Results:**
 
-detailed_address, lat, lng, distance, bearing showed only for users who booked in
+detailed_address, lat, lng showed only for users who booked in
 
 * 200 - Ok:
 
@@ -248,7 +248,7 @@ detailed_address, lat, lng, distance, bearing showed only for users who booked i
 
 * 200 - Ok:
 
-detailed_address, lat, lng, distance, bearing showed only for users who booked in
+detailed_address, lat, lng showed only for users who booked in
 
  {
 
