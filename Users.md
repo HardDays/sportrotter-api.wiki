@@ -28,16 +28,6 @@
         "user_type": "client",
 
         "gender": "female",
-   
-        "address": "Donetsk,
- 
-        "lat": 48.023704,
-
-        "lng": 37.8069014,
-
-        "distance": 12.1357838875515,
-
-        "bearing": "262.072144537292"
 
 }
 
@@ -79,16 +69,6 @@
 
         "gender": "female",
 
-        "address": "Donetsk,
- 
-        "lat": 48.023704,
-
-        "lng": 37.8069014,
-
-        "distance": 12.1357838875515,
-
-        "bearing": "262.072144537292"
-
       },
 
       {
@@ -115,21 +95,9 @@
 
         "diploma_id": 1,
 
-        "address": "sdsd",
-
         "phone": "121212",
 
         "description": "sdsdd",
-
-        "address": "Donetsk,
- 
-        "lat": 48.023704,
-
-        "lng": 37.8069014,
-
-        "distance": 12.1357838875515,
-
-        "bearing": "262.072144537292"
 
     }
 
@@ -336,8 +304,6 @@ For professional users:
    "gender": "male" or "female" or null,
 
    "user_type": "professional",
-
-   "address": "addr",
    
    "phone": "12228",
 
@@ -345,7 +311,17 @@ For professional users:
 
    "diploma": "base64  of diploma scan",
 
-   "background": "base64  of background"
+   "background": "base64  of background",
+
+    "address": "Donetsk,
+ 
+    "lat": 48.023704,
+
+    "lng": 37.8069014,
+
+     "distance": 12.1357838875515,
+
+     "bearing": "262.072144537292"
 
 }
 
@@ -430,8 +406,6 @@ For professional users:
    "date_of_birth" : "2017-08-10",
   
    "gender": "male" or "female" or null,
-
-   "address": "addr",
    
    "phone": "12228",
 
@@ -439,7 +413,17 @@ For professional users:
 
    "diploma": "base64  of diploma scan",
 
-   "background": "base64  of background"
+   "background": "base64  of background",
+
+    "address": "Donetsk,
+ 
+    "lat": 48.023704,
+
+    "lng": 37.8069014,
+
+    "distance": 12.1357838875515,
+
+     "bearing": "262.072144537292"
 
 }
 
