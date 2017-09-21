@@ -125,6 +125,8 @@ detailed_address, lat, lng, distance, bearing showed only for users who booked i
 
 **Params:** ?limit=1&offset=10&title=title&description=descr&address=adddr&user_id=1&dates[]=2015-10-03T00:32&dates[]=2015-10-03&radius=15
 
+radius in kilometers
+
 **Results:**
 
 detailed_address, lat, lng, distance, bearing showed only for users who booked in
