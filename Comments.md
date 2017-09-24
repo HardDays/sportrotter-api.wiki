@@ -112,18 +112,6 @@ Headers: [Authorization: token]
 
 Headers: [Authorization: token]
 
-**Body:**
-
-{
-
-    "activity_id": 10,
-
-    "title": "bbb",
-
-    "body": "aaa",
-
-}
-
 **Results:**
 
 * 200 - Ok
