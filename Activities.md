@@ -167,9 +167,11 @@ detailed_address, lat, lng showed only for users who booked in
 
 * 403 - Unauthorized
 
-# Create:
+# Get free slots:
  
-**Route:** /activities/get_free_slots/<activity_id>?date=2017-01-29
+**Route:** /activities/get_free_slots/<activity_id>
+
+**Params:** ?date=2017-01-29
 
 **Request:** GET
 
