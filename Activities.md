@@ -116,6 +116,73 @@ detailed_address, lat, lng showed only for users who booked in
 
 * 403 - Forbidden
 
+# GET
+
+**Route:** /activities/get/<activity_id>
+
+**Request:** GET
+
+**Results:**
+
+* 200 - Ok:
+
+detailed_address, lat, lng showed only for users who booked in
+
+ {
+
+        "id": 8,
+
+        "image_id": 33,
+
+        "title": "ff",
+
+        "price": 222,
+
+        "num_of_bookings": 22,
+
+        "address": "sd",
+
+        "description": "dsds",
+
+        "created_at": "2017-08-11T15:19:33.747Z",
+
+        "updated_at": "2017-08-11T15:19:33.747Z",
+
+        "user_id": 22,
+
+        "calendar": [],
+
+        "rate": 4.8,
+
+        "detailed_address": "detailed_address",
+
+        "lat": 48.023704,
+
+        "lng": 37.8069014,
+
+        "distance": 7.54082650006228,
+
+        "bearing": "262.072144537292"
+}
+
+* 403 - Unauthorized
+
+# Create:
+ 
+**Route:** /activities/get_free_slots/<activity_id>?date=2017-01-29
+
+**Request:** GET
+
+**Result**
+
+200 - Ok
+
+{
+
+    "free_slots": 5
+
+}
+
 
 # Discover: 
 
