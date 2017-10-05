@@ -40,6 +40,8 @@
 
 **Request:** GET
 
+**Params:** ?to=1
+
 **Params:** ?limit=2&offset=10
 
 **Headers:** [Authorization: token]
@@ -81,6 +83,8 @@
 **Route:** /messages/get_received
 
 **Request:** GET
+
+**Params:** ?from=1
 
 **Params:** ?limit=2&offset=10
 
