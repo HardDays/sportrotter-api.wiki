@@ -4,7 +4,7 @@
 
 **Request:** GET
 
-**Params:** ?limit=1&offset=10&title=title&description=descr&address=adddr&user_id=1&dates[]=2015-10-03T00:32&dates[]=2015-10-03
+**Params:** ?limit=1&offset=10&title=title&description=descr&address=adddr&user_id=1&dates[]=2015-10-03T00:32&dates[]=2015-10-03&category[]=cat&sub_category[]=sub_cat
 
 **Results:**
 
@@ -33,6 +33,10 @@ detailed_address, lat, lng showed only for users who booked in
         "detailed_address": "donetsk",
 
         "description": "dsds",
+
+        "category": "cat",
+
+        "sub_category": "subcat",
 
         "created_at": "2017-08-11T15:19:33.747Z",
 
@@ -67,6 +71,10 @@ detailed_address, lat, lng showed only for users who booked in
         "address": null,
 
         "description": null,
+
+        "category": "cat",
+
+        "sub_category": "subcat",
 
         "created_at": "2017-08-12T12:34:15.921Z",
 
@@ -143,6 +151,10 @@ detailed_address, lat, lng showed only for users who booked in
         "address": "sd",
 
         "description": "dsds",
+
+        "category": "cat",
+
+        "sub_category": "subcat",
 
         "created_at": "2017-08-11T15:19:33.747Z",
 
@@ -224,6 +236,10 @@ detailed_address, lat, lng showed only for users who booked in
 
         "description": "dsds",
 
+        "category": "cat",
+
+        "sub_category": "subcat",
+
         "created_at": "2017-08-11T15:19:33.747Z",
 
         "updated_at": "2017-08-11T15:19:33.747Z",
@@ -335,6 +351,10 @@ detailed_address, lat, lng showed only for users who booked in
 
         "description": "dsds",
 
+        "category": "cat",
+
+        "sub_category": "subcat",
+
         "created_at": "2017-08-11T15:19:33.747Z",
 
         "updated_at": "2017-08-11T15:19:33.747Z",
@@ -383,6 +403,10 @@ calendar - array of raw timestamps (can change, if needed)
         "detailed_address": "detailed_address",
 
         "description": "dsds",
+
+        "category": "cat",
+
+        "sub_category": "subcat",
 
         "calendar": ["year-MM-ddThh:mm:ss", ...],
 
@@ -474,6 +498,10 @@ calendar - array of raw timestamps (can change, if needed)
         "detailed_address": "detailed_address",
 
         "description": "dsds",
+
+        "category": "cat",
+
+        "sub_category": "subcat",
 
         "created_at": "2017-08-11T15:19:33.747Z",
 
