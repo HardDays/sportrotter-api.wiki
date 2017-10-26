@@ -26,6 +26,47 @@
 
 401 - Unauthorized
 
+# Login Twitter:
+ 
+**Route:** /auth/login_twitter
+
+**Request:** POST
+
+**Body:**
+
+{
+
+     "access_token": "daadasasdas",
+
+      "access_token_secret": "saffsdjkfds"
+
+}
+
+# Login Google:
+ 
+**Route:** /auth/login_google
+
+**Request:** POST
+
+**Body:**
+
+{
+
+     "authorization_code": "daadasasdas",
+
+}
+
+**Results**
+
+* 200 - OK
+
+{
+
+  "token" : "token"
+
+}
+
+401 - Unauthorized
 
 # Logout:
  
